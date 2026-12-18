@@ -19,7 +19,15 @@ error_log
 # Environment & Secrets
 .env
 .env.backup
-.env.*.local
+.env.*
+!.env.example
+!mobile/.env.example
+google-services.json
+**/google-services.json
+GoogleService-Info.plist
+**/GoogleService-Info.plist
+*.keystore
+*.jks
 
 # Docker local data
 ai_ergo_db_data/
